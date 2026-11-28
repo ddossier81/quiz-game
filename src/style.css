@@ -1,0 +1,161 @@
+/* General Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base Body Styles */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #f2f4f8, #dfe6ec);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Container */
+#app {
+  background-color: #fff;
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgb(0 0 0 / 10%);
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+}
+
+/* Headings, Text and List */
+h1,
+h2 {
+  margin-bottom: 1rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Timer Display */
+#timer {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #d63636;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+#timer[hidden] {
+  display: block;
+  visibility: hidden;
+}
+
+/* Centering layout */
+.layout-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Form Elements */
+input[type="text"] {
+  padding: 0.5rem;
+  width: 80%;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+/* Buttons */
+button {
+  padding: 0.6rem 1.2rem;
+  margin: 0.5rem;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+button:hover,
+button:focus-visible {
+  background-color: #357abd;
+}
+
+button.secondary {
+  background-color: #7a8794;
+}
+
+button.secondary:hover,
+button.secondary:focus-visible {
+  background-color: #5f6b77;
+}
+
+/* Radio Buttons */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+fieldset {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+  border: 0;
+}
+
+form label {
+  font-size: 1rem;
+  padding: 0.3rem;
+  cursor: pointer;
+}
+
+form input[type="radio"] {
+  margin-right: 0.5rem;
+}
+
+/* High score list */
+.highscores {
+  margin: 1rem 0;
+  text-align: left;
+}
+
+.highscores li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #eef1f4;
+}
+
+/* Status messages */
+.result-message {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 1rem 0;
+  color: green;
+}
+
+.error-message {
+  color: #c62828;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+.progress {
+  color: #6b7785;
+  font-size: 0.9rem;
+}
